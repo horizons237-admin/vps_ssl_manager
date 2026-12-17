@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+certs/
+acme-webroot/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.backup-*
+*.log
